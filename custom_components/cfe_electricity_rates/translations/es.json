@@ -1,0 +1,23 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Seleccione su tarifa CFE según la temperatura de su región. El límite mostrado es el consumo mensual antes de que apliquen tarifas más altas.",
+                "data": {
+                    "tariff": "Tarifa",
+                    "billing_cycle_day": "Día del Ciclo de Facturación (1-28)"
+                },
+                "data_description": {
+                    "tariff": "Su tarifa CFE basada en la temperatura de la región",
+                    "billing_cycle_day": "Día del mes en que termina su ciclo de facturación"
+                }
+            }
+        },
+        "error": {
+            "unknown": "Ocurrió un error desconocido."
+        },
+        "abort": {
+            "already_configured": "Esta configuración ya existe."
+        }
+    }
+}

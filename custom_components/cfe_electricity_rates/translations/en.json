@@ -1,0 +1,23 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Select your CFE tariff based on your region's temperature. The limit shown is the monthly consumption threshold before higher rates apply.",
+                "data": {
+                    "tariff": "Tariff",
+                    "billing_cycle_day": "Billing Cycle Day (1-28)"
+                },
+                "data_description": {
+                    "tariff": "Your CFE tariff based on region temperature",
+                    "billing_cycle_day": "Day of month when your billing cycle ends"
+                }
+            }
+        },
+        "error": {
+            "unknown": "Unknown error occurred."
+        },
+        "abort": {
+            "already_configured": "This configuration already exists."
+        }
+    }
+}
